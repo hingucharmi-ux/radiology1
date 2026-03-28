@@ -1,0 +1,34 @@
+# FastAPI & Server
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Database
+sqlalchemy[asyncio]>=2.0.25
+asyncpg>=0.29.0
+psycopg2-binary>=2.9.9  # For Alembic migrations (sync)
+
+# Config & Validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+email-validator>=2.0.0
+
+# Migrations
+alembic>=1.13.0
+
+# Auth (Phase 4)
+bcrypt>=4.0.0
+python-jose[cryptography]>=3.3.0
+
+# GCP (Secret Manager fallback + Speech-to-Text + Vertex AI + Storage)
+google-cloud-secret-manager>=2.16.0
+google-cloud-speech>=2.24.0
+google-cloud-aiplatform>=1.38.0
+google-cloud-storage>=2.14.0
+
+# PDF Export (Phase 9)
+reportlab>=4.0.0
+
+# Testing
+httpx>=0.26.0
+pytest>=7.4.0
+websockets>=12.0  # For manual WebSocket voice tests

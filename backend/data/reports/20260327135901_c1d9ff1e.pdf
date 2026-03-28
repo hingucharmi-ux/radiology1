@@ -1,0 +1,62 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 898 >>
+stream
+BT
+/F1 11 Tf
+50 780 Td
+14 TL
+(Radiology Medical Report - 2026-03-27 13:59:01 UTC) Tj
+T*
+() Tj
+T*
+(The radiology report is not available due to a technical issue.) Tj
+T*
+(A MedASR error indicates that the speech recognition system was unable to process the request.) Tj
+T*
+(This error may be caused by a variety of factors, including poor audio quality or a lack of) Tj
+T*
+(clear instructions.) Tj
+T*
+(The radiology report is not available at this time.) Tj
+T*
+(We are working to resolve the technical issue as soon as possible.) Tj
+T*
+(In the meantime, please contact our office for further assistance.) Tj
+T*
+(We apologize for any inconvenience this may cause.) Tj
+T*
+(A new radiology report will be generated once the technical issue is resolved.) Tj
+T*
+(Please allow some time for the report to be generated and reviewed.) Tj
+T*
+(We will contact you as soon as the report is available.) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000001134 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1260
+%%EOF
